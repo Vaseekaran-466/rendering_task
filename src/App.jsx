@@ -1,9 +1,9 @@
 import Card from "./Components/Card";
 import Task_1 from "./Components/Task_1";
-import Nullish from "./Nullish";
-import Signal from "./Signal";
-import Task_2 from "./Task_2";
-import Task_3 from "./Task_3";
+import Nullish from "./Components/Nullish";
+import Signal from "./Components/Signal";
+import Task_2 from "./Components/Task_2";
+import Task_3 from "./Components/Task_3";
 
 
 const App = () => {
